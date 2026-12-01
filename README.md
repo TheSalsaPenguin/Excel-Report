@@ -38,4 +38,4 @@ python make_sample_data.py   # creates 5 messy sample files in input/
 python merge_report.py
 ```
 
-**Need something like this for your business?** Fixed price from $250, delivered in a few days. [Email me](mailto:johanasgerpryds@gmail.com) · +45 30 25 35 93 · Kolding, Denmark
+**Har du brug for noget lignende?** Fast pris fra 1.800 kr., klar på få dage. [Skriv til mig](mailto:johanasgerpryds@gmail.com) · 30 25 35 93 · Kolding
